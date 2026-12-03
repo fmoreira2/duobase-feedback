@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in Duobase does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead. Do not paste passwords or real data.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Duobase, VS Code and operating system (e.g. Duobase 0.6.0, VS Code 1.107, macOS 15)
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options: [SQL Server, Azure SQL, PostgreSQL, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
